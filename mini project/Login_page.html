@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+    }
+
+    .main-heading{
+        
+        font-size: 26px;
+        font-weight: bold;
+        color: #2575fc;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    .container {
+      display: flex;
+      width: 100%;
+      background: linear-gradient(to bottom right, #FFCE32, #1D63FF);
+    }
+
+    /* Left side (form) */
+    .left {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .form-box {
+      background: #fff8e5;
+      padding: 40px;
+      border-radius: 12px;
+      width: 350px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-box h2 {
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .form-box p {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .form-box label {
+      font-size: 14px;
+      font-weight: bold;
+      margin: 10px 0 5px;
+      display: block;
+    }
+
+    .form-box input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    .form-box a {
+      font-size: 12px;
+      color: #f0a500;
+      text-decoration: none;
+      float: right;
+      margin-top: -10px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-bottom: 15px;
+    }
+
+    .btn-signin {
+      background: linear-gradient(to right, #1D63FF, #FFCE32);
+      color: white;
+    }
+
+    .btn-google, .btn-github {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .or {
+      text-align: center;
+      font-size: 14px;
+      color: #777;
+      margin: 10px 0;
+    }
+
+    .signup {
+      text-align: center;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .signup a {
+      color: #2575fc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 20px;
+      color: #777;
+    }
+
+    /* Right side (image + overlay) */
+    .right {
+      flex: 1;
+      background: url("https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=60") no-repeat center center/cover;
+      display: flex;
+      align-items: flex-end;
+      padding: 50px;
+      color: white;
+      border-radius: 30px;
+      position: relative;
+    }
+
+    .right::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.4);
+    }
+
+    .right-text {
+      position: relative;
+      z-index: 1;
+      max-width: 500px;
+    }
+
+    .right-text h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .right-text p {
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+      .right {
+        height: 250px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!--left side-->
+  <div class="container">
+      <div class="left">
+      <div class="form-box">
+        <h1 class="main-heading">Exam Prep Zone</h1>
+        <h2>Welcome Back</h2>
+        <p>Sign in to your account to continue</p>
+        
+        <form>
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" required>
+
+          <label>Password</label>
+          <input type="password" placeholder="Enter your password" required>
+          <a href="#">Forgot password?</a>
+
+          <button type="submit" class="btn btn-signin">Sign In</button>
+
+          <div class="or">or</div>
+
+          <button type="button" class="btn btn-google"> 
+            <span><img src="https://i.pinimg.com/originals/68/3d/9a/683d9a1a8150ee8b29bfd25d46804605.png"
+     alt="GitHub Logo" width="20" height="20"></span> Continue with Google
+          </button>
+          <button type="button" class="btn btn-github">
+            <span><img src="https://logowik.com/content/uploads/images/github9775.jpg"
+     alt="GitHub Logo" width="20" height="20">
+</span> Continue with GitHub
+          </button>
+        </form>
+
+        <div class="signup">
+          Don’t have an account? <a href="Signup_page.html">Sign up</a>
+        </div>
+
+        <footer>
+          © 2024 Examprepzone. All rights reserved.
+        </footer>
+      </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+      <div class="right-text">
+        <h2>Transform Your Ideas into Smart Notes</h2>
+        <p>Experience the future of note-taking with AI-powered features that help you organize, search, and connect your thoughts seamlessly.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
